@@ -1,3 +1,0 @@
-﻿  main.cpp
-U:\Programming Fundamentals\Circles\Circles\Circles\main.cpp(62,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
-  Circles.vcxproj -> U:\Programming Fundamentals\Circles\Circles\x64\Debug\Circles.exe

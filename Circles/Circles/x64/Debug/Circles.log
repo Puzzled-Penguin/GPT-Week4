@@ -1,0 +1,3 @@
+﻿  main.cpp
+E:\GitHub\GPT-Week4\Circles\Circles\main.cpp(73,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Circles.vcxproj -> E:\GitHub\GPT-Week4\Circles\x64\Debug\Circles.exe
